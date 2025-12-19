@@ -1,7 +1,7 @@
 <h1 align="center" style="font-family: 'Poppins', sans-serif; color: #4A4A4A;"> Hi there! 👋</h1>
 
 <p align="center" style="font-family: 'Poppins', sans-serif; color: #4A4A4A;">
-I'm a second-year university student with a passion for full-stack development.<br>
+I'm with a passion for full-stack development.<br>
 My interests lie in web development, software engineering, and building AI systems.  
 </p>
 
@@ -108,3 +108,4 @@ My interests lie in web development, software engineering, and building AI syste
 
 <!-- Add this to the head of your HTML file -->
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
