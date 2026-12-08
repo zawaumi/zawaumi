@@ -1,7 +1,7 @@
 <h1 align="center" style="font-family: 'Poppins', sans-serif; color: #4A4A4A;"> Hi there! 👋</h1><p align="center" style="font-family: 'Poppins', sans-serif; color: #4A4A4A;">
 I'm with a passion for full-stack development.<br>
 My interests lie in web development, software engineering, and building AI systems.  
-</p><h2 align="center" style="font-family: 'Poppins', sans-serif; color: #4A4A4A;">Terrarian Yeah!</h2><p align="center">
+</p><h2 align="center" style="font-family: 'Poppins', sans-serif; color: #4A4A4A;">I am a Terrarian</h2><p align="center">
   <img src="images/terraria.png" alt="Terraria Image" style="border-radius: 10px;"/>
 </p><!--
 [![Rating](https://badgen.org/img/atcoder/hasitaka/rating/algorithm?style=plastic)](https://atcoder.jp/users/hasitaka?contestType=algo)
